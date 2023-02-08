@@ -82,3 +82,7 @@ $ make O=$TEGRA_KERNEL_OUT modules -j$(nproc)
 $ make O=$TEGRA_KERNEL_OUT modules_install INSTALL_MOD_PATH=$TEGRA_MODULES_OUT
 $ make O=$TEGRA_KERNEL_OUT headers_install INSTALL_HDR_PATH=$TEGRA_HEADERS_OUT
 ```
+
+## Testing the compiled kernel
+
+There are some strategies in https://github.com/OE4T/meta-tegra/discussions/997.  TODO: Update this section (help/volunteers appreciated)
