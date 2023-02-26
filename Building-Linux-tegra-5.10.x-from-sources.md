@@ -1,8 +1,8 @@
 # Introduction
 
-This wiki page contains instructions to download and build Linux kernel source code for Tegra, several parts of this wiki were based from  the documentation online: [NVIDIA Jetson Linux Developer Guide 35.1 Release](https://docs.nvidia.com/jetson/archives/r35.1/DeveloperGuide/index.html).
+This wiki page contains instructions to download and build Linux kernel source code for Tegra, several parts of this wiki were based from  the documentation online: [NVIDIA Jetson Linux Developer Guide 35.2.1 Release](https://docs.nvidia.com/jetson/archives/r35.2.1/DeveloperGuide/index.html).
 
-[L4T 35.1](https://developer.nvidia.com/embedded/jetson-linux-r351) is used by JetPack 5.0
+[L4T R35.2.1](https://developer.nvidia.com/embedded/jetson-linux-r3521) is used by JetPack 5.1
 
 # Build Kernel
 
@@ -10,7 +10,7 @@ Please follow the instructions to build the kernel image and device tree.
 
 ## 1. Download and install the Toolchain
 
-NVIDIA recommends using the **Bootlin 9.3** toolchain for **L4T 35.1**
+NVIDIA recommends using the **Bootlin 9.3** toolchain for **L4T R35.2.1**
 
 Download the pre-built toolchain binaries from this link [Bootlin Toolchain gcc 9.3](https://developer.nvidia.com/embedded/jetson-linux/bootlin-toolchain-gcc-93) 
 
@@ -34,19 +34,19 @@ You can download the Linux kernel sources via git or manually (via `wget`). It i
 ### 2.1. Using wget
 
 ```
-$ wget https://github.com/OE4T/linux-tegra-5.10/archive/refs/heads/oe4t-patches-l4t-r35.1.zip
+$ wget https://github.com/OE4T/linux-tegra-5.10/archive/refs/heads/oe4t-patches-l4t-r35.2.1.zip
 ```
 
 If you get an issue, try with the following command:
 
 ```
-$ wget https://github.com/OE4T/linux-tegra-5.10/archive/refs/heads/oe4t-patches-l4t-r35.1.zip --no-check-certificate
+$ wget https://github.com/OE4T/linux-tegra-5.10/archive/refs/heads/oe4t-patches-l4t-r35.2.1.zip --no-check-certificate
 ```
 
 ### 2.2. Using git
 
 ```
-$ git clone -b oe4t-patches-l4t-r35.1 https://github.com/OE4T/linux-tegra-5.10.git
+$ git clone -b oe4t-patches-l4t-r35.2.1 https://github.com/OE4T/linux-tegra-5.10.git
 ```
 
 ## 3. Compile kernel and dtb
@@ -67,7 +67,7 @@ $ mkdir $TEGRA_KERNEL_OUT $TEGRA_MODULES_OUT $TEGRA_HEADERS_OUT
 ```
 $ export CROSS_COMPILE=/opt/gcc-bootlin-9.3.0/bin/aarch64-buildroot-linux-gnu-
 $ export ARCH=arm64
-$ export LOCALVERSION=-r35.1
+$ export LOCALVERSION=-r35.2.1
 ```
 
 **Note:** the last command `export LOCALVERSION` is optional.
